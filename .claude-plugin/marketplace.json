@@ -53,7 +53,7 @@
     {
       "name": "dev-dynamic-memory",
       "source": "./plugins/dev/dev-dynamic-memory",
-      "description": "Sistema de memoria dinamica por proyecto: puntos de guardado manuales /start y /wrap-up, /handoff para traspasar tareas entre miembros del equipo, y /memory-status y /memory-forget para inspeccionar y corregir la memoria a mano. Memoria organizada por tipos (usuario, feedback, proyecto, referencias) con indice, snapshots de sesion y handoffs, local al proyecto y fuera de git.",
+      "description": "Sistema de memoria dinamica por proyecto: puntos de guardado manuales /start y /wrap-up, gancho SessionStart que recuerda el indice y los siguientes pasos al abrir cada sesion, /handoff para traspasar tareas entre miembros del equipo, y /memory-status y /memory-forget para inspeccionar y corregir la memoria a mano. Memoria organizada por tipos (usuario, feedback, proyecto, referencias) con indice, snapshots de sesion y handoffs, consolidacion del feedback en reglas y presupuesto de tamano, local al proyecto y fuera de git.",
       "category": "dev",
       "keywords": ["memoria", "contexto", "sesiones", "productividad"]
     },

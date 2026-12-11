@@ -1,7 +1,7 @@
 {
   "name": "dev-dynamic-memory",
-  "version": "1.0.0",
-  "description": "Sistema de memoria dinamica por proyecto para Claude Code: puntos de guardado manuales (/start, /wrap-up), /handoff para traspasar tareas entre miembros del equipo, y /memory-status y /memory-forget para inspeccionar y corregir la memoria a mano. Memoria organizada por tipos (usuario, feedback, proyecto, referencias), con indice, snapshots de sesion y handoffs, todo local al proyecto y fuera de git.",
+  "version": "1.1.0",
+  "description": "Sistema de memoria dinamica por proyecto para Claude Code, en espanol: puntos de guardado manuales (/start, /wrap-up), gancho SessionStart que inyecta el indice y los siguientes pasos al abrir cada sesion, /handoff para traspasar tareas entre miembros del equipo, y /memory-status y /memory-forget para inspeccionar y corregir la memoria a mano. Memoria organizada por tipos (usuario, feedback, proyecto, referencias), con indice, snapshots de sesion y handoffs, consolidacion del feedback en reglas y presupuesto de tamano, todo local al proyecto y fuera de git.",
   "author": {
     "name": "Alejandro Roca"
   }

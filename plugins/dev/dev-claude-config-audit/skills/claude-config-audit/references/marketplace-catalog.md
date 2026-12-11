@@ -14,6 +14,6 @@
 | `dev-dynamic-memory` | dev | memoria, contexto, sesiones, productividad | El proyecto no tiene ningún sistema de memoria entre sesiones (nada en `.claude/memory/` o equivalente) y parece un proyecto de trabajo continuado en el tiempo. |
 | `dev-superarchitect` | dev | arquitectura, planificacion, diseno, adr | El proyecto no tiene ningún agente/comando de planificación de arquitectura previo a codificar. |
 | `dev-statusline` | dev | statusline, cli, productividad, settings | La configuración no tiene una statusline personalizada (relevante solo si el usuario pregunta por productividad/DX, no es un hallazgo de seguridad/estructura). |
-| `sost-generador-cdm-dataie` | sost | sostenibilidad, esg, informes, cuadro de mando, dataie | Solo si el proyecto/uso detectado es de consultoría de sostenibilidad (ESG) — no aplica a proyectos de desarrollo software. |
+| `sost-generador-presentacion-resultados` | sost | sostenibilidad, esg, informes, cuadro de mando, presentacion de resultados, dataie | Solo si el proyecto/uso detectado es de consultoría de sostenibilidad (ESG) — no aplica a proyectos de desarrollo software. |
 
 No sugerir `dev-claude-config-audit` (este propio plugin) como recomendación — sería circular.
